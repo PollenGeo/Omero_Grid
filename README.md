@@ -1,2 +1,2 @@
 # Omero_Grid
-Omer grid
+Omero grid
